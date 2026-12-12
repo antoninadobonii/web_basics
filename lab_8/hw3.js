@@ -1,0 +1,27 @@
+/*let a = 7;
+console.log(a);
+console.log("унарні:");
+console.log(++a);
+console.log(-a);
+console.log(--a);
+console.log(typeof a);
+console.log("бінарні: ");
+let b = 3;
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
+console.log(a ** b);
+console.log("тернарні: ");
+let age = 22;
+let result = age >= 18? "Повнолітній" : "Неповнолітній";
+console.log(result);
+let num = -4;
+let res = num < 0? "Від'ємне" : "Додатнє";
+console.log(res);*/
+let n1 = "Нехай завжди буде сонце,";
+let n2 = "Нехай завжди буде небо,";
+let n3 = "Нехай завжди буде мама,";
+let n4 = "Нехай завжди буду я.";
+let result = n1.concat(n2, n3, n4);
+console.log(result);
